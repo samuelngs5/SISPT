@@ -1,0 +1,4 @@
+ok maintenant onva tester le plus gros jeu de parametre possible avec plus grande et plus petite valeur possible de D*dt : de 1e-2 a 1e-5 inclus 
+et donc il faut aussi la plus grande fenetre pour les grand D*dt (40 pixels) et on va peut etre observer du coup des changements dans les estimations pour un meme jeu de parametre quand la taille de la fenetre est plus grande
+
+on va se la faire sans motion blur pour celle la 

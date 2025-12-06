@@ -1,0 +1,8 @@
+ok maintenant on a vu que c'etait pas particulierement les nouvellles valeurs de N et D qui 
+faisait ces simulations ou l'EM est pas tres bon par rapport au MLE, mais plus probablement la modelisation du motion blur
+
+ce qui est bizarre c'est que dans certain cas, ce MB va pas forcement affecter l'EM mais c'est plutot le MLE qui va mieux estimer D avec du motion blur
+-> par exemple cas q=1 n=2000 D=dt=0.1
+
+ce qu'on va simuler maintenant ca va etre de voir ce que ca change quand on rajoute le motion b pour la generation des images,
+ sans changer les methodes, on augmente pas la taille de la psf modelisee

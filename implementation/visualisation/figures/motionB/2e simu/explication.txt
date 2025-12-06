@@ -1,0 +1,4 @@
+on a changé un peu les valeurs de photons de signal N (50 200 1000)
+on met la variable q comme controle du rapport signal bruit
+j'ai enlevé le motion blur des images generees en mettant step blur = 1
+j'ai remis D = 0.01 meme si du coup le motion blur est moins present

@@ -1,0 +1,9 @@
+on veut faire 2 figure dans cette simulation ;
+
+- on veut avoir une comparaison pratique 1-step/2 step avec SI et sans motion blur
+on veut donc comparer mle_si et em-mle_si
+
+-on veut avoir une comparaison de la methode em avec et sans SI pour voir commment la si impacte l'em
+le tout sans mb
+
+les methodes qu'on va donc simuler c'est mle_si, em-mle_flat et em-mle_si

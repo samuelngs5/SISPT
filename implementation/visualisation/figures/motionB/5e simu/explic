@@ -1,0 +1,4 @@
+maintenant on va essayer de tester un max de parametre avec controle sur q mais sans motion blur 
+pour voir exactement quelles valeurs de N et dt sont favorables a l'EM ou au MLE pour ensuite pouvoir identifier ses parametres
+
+aussi on est passé a 10 pixels parce que ca a l'air de jouer un peu 

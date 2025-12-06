@@ -1,0 +1,5 @@
+
+On reste sans motion blur et on regarde le jeu de parametre problematique qu'on avait a la simu 1
+->valeurs de N : 100, 500, 2000 /// D = 0.1 parce qu'on voulait amplifier le motion blur
+
+on met npix a 30 parce que la particule fluo bouge plus vite avec D=0.1

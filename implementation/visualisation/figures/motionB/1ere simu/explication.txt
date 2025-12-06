@@ -1,0 +1,13 @@
+test avec du motion blur, 
+step blur = 10
+
+R = 1/6
+npix = 30
+
+em-mle0 il prend pas en compte le motion blur et agrandit pas la psf en consequence 
+em mle0.17 il agrandit la psf en considetant le motion b
+
+le mle  il ajuste la taille de la psf avec sigma blur
+
+valeurs de N : 100, 500, 2000
+D = 0.1 parce qu'on voulait amplifier le motion blur
